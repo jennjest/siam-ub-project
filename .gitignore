@@ -1,0 +1,15 @@
+# File cache
+web1/cache/*
+web2/cache/*
+web3/cache/*
+
+# File data volume docker
+prometheus_data/
+grafana_data/
+
+# File konfigurasi lokal (jika ada)
+*.log
+*.tmp
+
+# Folder ansible (jika sudah dihapus)
+ansible/

@@ -1,0 +1,12 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: 'web-servers'
+    static_configs:
+      - targets: ['172.18.0.40:9113', '172.18.0.41:9113', '172.18.0.42:9113']
+    relabel_configs:
+      - source_labels: [__address__]
+        target_label: instance
+        regex: '([^:]+):.*'
+        replacement: '${1}'

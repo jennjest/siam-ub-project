@@ -1,0 +1,4 @@
+zone "siam.ub.local" {
+    type master;
+    file "/etc/bind/db.siam.ub.local";
+};

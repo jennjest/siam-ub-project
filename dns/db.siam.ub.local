@@ -1,0 +1,13 @@
+$TTL    604800
+@       IN      SOA     siam.ub.local. admin.siam.ub.local. (
+                  2026051701     ; Serial
+                  604800         ; Refresh
+                  86400          ; Retry
+                  2419200        ; Expire
+                  604800 )       ; Negative Cache TTL
+;
+@       IN      NS      ns1.siam.ub.local.
+ns1     IN      A       172.18.0.2      ; IP DNS container
+@       IN      A       172.18.0.3      ; IP HAProxy (siam.ub.local)
+www     IN      CNAME   @
+
